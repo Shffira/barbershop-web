@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Page</title>
+  
+  <style>
+/* Background full screen */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Kotak login dengan efek glassmorphism */
+.login-box {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 40px;
+  width: 300px;
+  text-align: center;
+  color: #fff;
+}
+
+h2 {
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 0.9em;
+  margin-bottom: 20px;
+  color: #f0f0f0;
+}
+
+/* Input box */
+.input-box {
+  position: relative;
+  margin-bottom: 15px;
+
+  .input-box{
+    width: 100%;
+    padding: 12px 40px 12px 15px;
+    border: none;
+    border-radius: 10px;
+    
+
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="login-box">
+      <h2>Login</h2>
+      <p>Welcome back please login to your account</p>
+
+      <form>
+        <div class="input-box">
+          <input type="text" placeholder="User Name" required>
+          <span class="icon">👤</span>
+        </div>
+
+        <div class="input-box">
+          <input type="password" placeholder="Password" required>
+          <span class="icon">👁</span>
+        </div>
+
+        <label class="remember">
+          <input type="checkbox" checked>
+          Remember me
+        </label>
+
+        <button type="submit">Login</button>
+
+        <p class="signup">Don’t have an account? <a href="#">Signup</a></p>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>

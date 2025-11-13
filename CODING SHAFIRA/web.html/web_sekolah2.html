@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SMK Pesat IT XPro – IT Expert and Professional</title>
+<style>
+  /* ====== GLOBAL STYLE ====== */
+  body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #fff;
+    color: #11115a;
+  }
+  h1,h2,h3 {
+    margin: 0;
+  }
+  a {
+    text-decoration: none;
+  }
+
+  /* ====== HEADER ====== */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+  }
+  header img {
+    height: 45px;
+  }
+  nav a {
+    margin: 0 20px;
+    font-weight: 600;
+    color: #1a1a88;
+  }
+  .btn-header {
+    background: #f7a400;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 6px;
+  }
+
+  /* ====== HERO ====== */
+  .hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 60px;
+    gap: 40px;
+  }
+  .hero-text {
+    flex: 1 1 450px;
+  }
+  .hero-text h1 {
+    font-size: 2.5rem;
+    line-height: 1.2;
+  }
+  .hero-text p {
+    font-size: 1rem;
+    color: #555;
+  }
+  .hero-btns a {
+    margin-right: 10px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    display: inline-block;
+  }
+  .btn-primary {
+    background: #f7a400;
+    color: #fff;
+  }
+  .btn-outline {
+    border: 2px solid #11115a;
+    color: #11115a;
+  }
+  .hero img {
+    flex: 1 1 400px;
+    max-width: 480px;
+    border-radius: 12px;
+  }
+
+  /* ====== PERUSAHAAN ALUMNI ====== */
+  .perusahaan {
+    text-align: center;
+    margin: 40px auto;
+  }
+  .perusahaan img {
+    height: 45px;
+    margin: 15px;
+  }
+
+  /* ====== MENGAPA MEMILIH ====== */
+  .mengapa-section {
+    text-align: center;
+    padding: 100px 20px;
+  }
+  .mengapa-section h2 {
+    font-size: 2.2rem;
+    color: #11115a;
+    margin-bottom: 15px;
+  }
+  .mengapa-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+  }
+  .mengapa-card {
+    width: 330px;
+    background: #f6f7f8;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  }
+  .mengapa-card ul {
+    text-align: left;
+    list-style: none;
+    padding: 0;
+  }
+  .mengapa-card li::before {
+    content: "✔";
+    color: #f7a400;
+    margin-right: 8px;
+  }
+  .mengapa-card img {
+    width: 100%;
+    border-radius: 12px;
+    margin-top: 15px;
+  }
+
+  /* ====== 3 JURUSAN ====== */
+  .jurusan-section {
+    text-align: center;
+    padding: 80px 20px;
+    background: #fff;
+  }
+  .jurusan-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+  }
+  .jurusan-card {
+    width: 320px;
+    background: #f7f8ff;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  }
+  .jurusan-card h3 {
+    background: #f7a400;
+    color: #fff;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+  }
+  .jurusan-card ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+  }
+  .jurusan-card li::before {
+    content: "✔";
+    color: #f7a400;
+    margin-right: 8px;
+  }
+  .btn-silabus {
+    display: block;
+    margin-top: 20px;
+    background: #11115a;
+    color: #fff;
+    padding: 10px;
+    border-radius: 6px;
+  }
+
+  /* ====== PORTOFOLIO DKV ====== */
+  .porto-section {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 40px;
+    gap: 40px;
+  }
+  .porto-video iframe {
+    width: 560px;
+    height: 315px;
+    border-radius: 10px;
+  }
+  .porto-text {
+    max-width: 400px;
+  }
+  .porto-text h2 {
+    font-size: 2rem;
+    color: #11115a;
+  }
+  .porto-text ul {
+    list-style: none;
+    padding: 0;
+  }
+  .porto-text li::before {
+    content: "✔";
+    color: #f7a400;
+    margin-right: 8px;
+  }
+  .btn-porto {
+    display: inline-block;
+    margin-top: 20px;
+    background: #11115a;
+    color: #fff;
+    padding: 10px 14px;
+    border-radius: 6px;
+  }
+
+  /* ====== FORM PENDAFTARAN ====== */
+  .form-section {
+    background: #f6f7f8;
+    padding: 80px 20px;
+    text-align: center;
+  }
+  form {
+    max-width: 450px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  input, textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: 'Poppins';
+  }
+  button {
+    background: #f7a400;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: 600;
+  }
+
+  footer {
+    text-align: center;
+    padding: 25px;
+    background: #11115a;
+    color: #fff;
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <img src="https://smkpesat.sch.id/assets/logo.png" alt="SMK Pesat Logo">
+  <nav>
+    <a href="#">Beranda</a>
+    <a href="#">Blog</a>
+    <a href="#">Instagram</a>
+  </nav>
+  <a href="#" class="btn-header">Hubungi Kami</a>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <h4 style="color:#f7a400;">TELAH DIPERCAYA OLEH 2000+ ORANG TUA & SISWA</h4>
+    <h1>Kompetensi Teruji dengan Portofolio Level Industri</h1>
+    <p>Sekolah Vokasi Informatika Terbaik dengan 3 Jurusan di Bidang IT:</p>
+    <ul style="list-style:none; padding:0;">
+      <li>✔ Teknik Komputer dan Jaringan</li>
+      <li>✔ Desain Komunikasi Visual</li>
+      <li>✔ Rekayasa Perangkat Lunak</li>
+    </ul>
+    <div class="hero-btns">
+      <a href="#" class="btn-outline">Lihat Program Sekolah</a>
+      <a href="#" class="btn-primary">Daftar Sekarang</a>
+    </div>
+  </div>
+  <img src="https://smkpesat.sch.id/assets/hero.png" alt="Hero Image">
+</section>
+
+<!-- PERUSAHAAN -->
+<section class="perusahaan">
+  <p>Perusahaan tempat siswa magang dan alumni kami bekerja</p>
+  <div>
+    <img src="https://smkpesat.sch.id/assets/telkomsat.png">
+    <img src="https://smkpesat.sch.id/assets/maxplus.png">
+    <img src="https://smkpesat.sch.id/assets/orva.png">
+    <img src="https://smkpesat.sch.id/assets/asnet.png">
+  </div>
+</section>
+
+<!-- MENGAPA MEMILIH -->
+<section class="mengapa-section">
+  <h2>Mengapa <span>Memilih SMK Pesat IT XPro</span></h2>
+  <p>Kami Fokus pada Kompetensi dan Pembentukan Karakter untuk siap terjun ke Industri.</p>
+  <div class="mengapa-container">
+    <div class="mengapa-card">
+      <h3>Vocational Program</h3>
+      <ul>
+        <li>Memiliki Portofolio Level Industri</li>
+        <li>Memiliki Sertifikasi Kompetensi</li>
+        <li>Kuliah Terarah ke PTN/PTS</li>
+      </ul>
+    </div>
+    <div class="mengapa-card" style="background-color:#fff4f1;">
+      <h3>Professional Program</h3>
+      <ul>
+        <li>Berkarakter</li>
+        <li>Berkolaborasi Efektif</li>
+        <li>Diterima di Dunia Industri</li>
+        <li>Berjiwa Wirausaha</li>
+      </ul>
+    </div>
+    <div class="mengapa-card">
+      <h3>Religius Program</h3>
+      <ul>
+        <li>Menjaga Wudhu</li>
+        <li>Shalat Dhuha</li>
+        <li>Tadarus Al-Qur’an</li>
+        <li>Shalat Berjamaah</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 3 JURUSAN -->
+<section class="jurusan-section">
+  <h2>3 <span style="color:#11115a;">Jurusan IT</span></h2>
+  <p>Berikut ini adalah Jurusan IT yang terdapat di sekolah kami</p>
+  <div class="jurusan-cards">
+    <div class="jurusan-card">
+      <h3>🖧 Teknik Komputer & Jaringan</h3>
+      <ul>
+        <li>Dasar Komputer</li>
+        <li>Server Hardening</li>
+        <li>Cisco CCNA</li>
+      </ul>
+      <a href="#" class="btn-silabus">Download Silabus</a>
+    </div>
+    <div class="jurusan-card">
+      <h3>🎨 Desain Komunikasi Visual</h3>
+      <ul>
+        <li>Desain Grafis</li>
+        <li>Fotografi</li>
+        <li>Video Animasi</li>
+      </ul>
+      <a href="#" class="btn-silabus">Download Silabus</a>
+    </div>
+    <div class="jurusan-card">
+      <h3>💻 Rekayasa Perangkat Lunak</h3>
+      <ul>
+        <li>Web Desain HTML, CSS, JS</li>
+        <li>Laravel & MySQL</li>
+        <li>React Native</li>
+      </ul>
+      <a href="#" class="btn-silabus">Download Silabus</a>
+    </div>
+  </div>
+</section>
+
+<!-- PORTOFOLIO DKV -->
+<section class="porto-section">
+  <div class="porto-video">
+    <iframe src="https://www.youtube.com/embed/L_0G2vQ7w4U" title="Film Pendek PRANA" frameborder="0" allowfullscreen></iframe>
+    <h3>Film Pendek PRANA</h3>
+    <p>Zulvicar, Kaisar Raudatul, Ghina<br><b>Karya siswa X dan XI DKV</b></p>
+  </div>
+  <div class="porto-text">
+    <h2>Portofolio <span style="color:#11115a;">DKV</span></h2>
+    <p>Pada portofolio siswa - siswi DKV kami mengemas dalam berbagai bentuk diantaranya:</p>
+    <ul>
+      <li>Desain Grafis</li>
+      <li>Video Pendek</li>
+      <li>3D Desain</li>
+      <li>Foto</li>
+      <li>Video Animasi</li>
+    </ul>
+    <a href="#" class="btn-porto">Lihat Portofolio Lainnya</a>
+  </div>
+</section>
+
+<!-- FORM PENDAFTARAN -->
+<section class="form-section">
+  <h2>Daftar Sekarang</h2>
+  <form>
+    <input type="text" placeholder="Nama">
+    <input type="text" placeholder="Subjek">
+    <textarea rows="4" placeholder="Komentar"></textarea>
+    <button>Kirim</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2025 SMK Pesat IT XPro. All rights reserved.
+</footer>
+
+</body>
+</html>

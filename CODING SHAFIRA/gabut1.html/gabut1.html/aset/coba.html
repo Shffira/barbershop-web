@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio RPL</title>
+  <style>
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  color: #1e1e1e;
+}
+
+/* PORTFOLIO SECTION */
+.portfolio {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.portfolio h1 {
+  font-size: 45px;
+  color: #1e1e1e;
+  font-weight: 700;
+}
+
+.portfolio h1 span {
+  color: #0C084C;
+}
+
+.portfolio p {
+  color: #444;
+  font-size: 16px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+/* LIST STYLE */
+.portfolio-list {
+  list-style: none;
+  margin-bottom: 30px;
+}
+
+.portfolio-list li {
+  font-size: 15px;
+  color: #555;
+  margin: 6px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portfolio-list li::before {
+  content: "✔";
+  color: #ffb100;
+  margin-right: 8px;
+  font-weight: bold;
+}
+
+/* BUTTON PRIMARY */
+.btn-primary {
+  display: inline-block;
+  background-color:#0C084C;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+  transition: background 0.3s;
+}
+
+.btn-primary:hover {
+  background-color:#0C084C;
+}
+
+/* GRID PROJECTS */
+.portfolio-grid {
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 40px;
+}
+
+/* CARD STYLE */
+.card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card h3 {
+  color: #0C084C;
+  font-size: 20px;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+.card p {
+  color: #555;
+  margin: 8px 20px;
+  font-size: 14px;
+}
+
+.card .author {
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+/* BUTTON WEBSITE */
+.btn-visit {
+  display: inline-block;
+  background-color: #fbbf24;
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.btn-visit:hover {
+  background-color: #f59e0b;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .portfolio h1 {
+    font-size: 36px;
+  }
+
+  .portfolio p {
+    font-size: 14px;
+  }
+
+  .portfolio-list li {
+    font-size: 14px;
+  }
+}
+
+
+  </style>
+</head>
+<body>
+
+  <section class="portfolio">
+    <div class="container">
+      <h1>Portofolio <span>RPL</span></h1>
+      <p>Pada portofolio siswa - siswi RPL kami mengemas dalam berbagai bentuk diantaranya :</p>
+      <ul class="portfolio-list">
+        <li>UI/UX Desain</li>
+        <li>Web Landing page</li>
+        <li>Web Application</li>
+        <li>Mobile Application</li>
+      </ul>
+
+      <a href="#" class="btn-primary">Lihat Portofolio Lainnya</a>
+
+      <div class="portfolio-grid">
+        <!-- Card 1 -->
+        <div class="card">
+          <img src="https://via.placeholder.com/500x300" alt="Healthwell">
+          <h3>Healthwell</h3>
+          <p>Website Kesehatan Cerdas Berbasis AI</p>
+          <p class="author">Karya : Revan, Ridwan, Pierre (XI RPL)</p>
+          <a href="#" class="btn-visit">Kunjungi Website</a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+          <img src="https://via.placeholder.com/500x300" alt="Clevo">
+          <h3>Clevo</h3>
+          <p>Website Education and Learning</p>
+          <p class="author">Karya : Arriva Zweena (XII RPL)</p>
+          <a href="#" class="btn-visit">Kunjungi Website</a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+          <img src="https://via.placeholder.com/500x300" alt="Smart Family">
+          <h3>Smart Family</h3>
+          <p>Website Health and Wellbeing Family</p>
+          <p class="author">Karya : Rasya Falahida Sastra (XII RPL)</p>
+          <a href="#" class="btn-visit">Kunjungi Website</a>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card">
+          <img src="https://via.placeholder.com/500x300" alt="Do Travel">
+          <h3>Do Travel</h3>
+          <p>Website Open Trip</p>
+          <p class="author">Karya : Vanya & Shaima (XI RPL)</p>
+          <a href="#" class="btn-visit">Kunjungi Website</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
